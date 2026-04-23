@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajax</title>
+    <script src="{{ url_for('static', filename='ajax.js') }}"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Instructors</h2>
+
+    <div id="infodiv">
+        Information goes here
+    </div>
+
+    <div>
+        <form>
+            <label for="staff">Choose an instructor:</label>
+            <select id="staff" name="staff" onchange="getInfo(this.value);">
+                <option value="">Select someone:</option>
+                <option value="parag">Parag</option>
+                <option value="kiril">Kiril</option>
+                <option value="omar">Omar</option>
+            </select>
+        </form>
+    </div>
+</body>
+</html>

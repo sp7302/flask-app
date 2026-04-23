@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background: #f7f7f7;
+}
+
+.container {
+    max-width: 700px;
+    background: white;
+    padding: 24px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+#infodiv {
+    margin: 20px 0;
+    padding: 16px;
+    border: 1px solid #ccc;
+    background: #fafafa;
+    min-height: 120px;
+}
+
+select {
+    margin-top: 8px;
+    padding: 6px 10px;
+    font-size: 16px;
+}
+
+.profile-image {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin: 12px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
